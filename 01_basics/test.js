@@ -9,4 +9,4 @@
  let accountemail =" tajid@gmail.com "
 var accounPassword = "12313"
 accountcity = "jaipur"
-console.log (accountId);
+console.log (accountId)
